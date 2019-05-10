@@ -1,0 +1,1 @@
+Foodies is a web app that will provide a good source of the nearby restaurants so the users can discover, browse all the restaurants near him or perform a keyword search and order their food from mouthwatering photo-driven menus.
